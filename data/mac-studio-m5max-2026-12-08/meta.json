@@ -1,0 +1,355 @@
+{
+  "chip": "Apple M5 Max",
+  "cpu_map": [
+    {
+      "cluster": "M0",
+      "cpu": 0
+    },
+    {
+      "cluster": "M0",
+      "cpu": 1
+    },
+    {
+      "cluster": "M0",
+      "cpu": 2
+    },
+    {
+      "cluster": "M0",
+      "cpu": 3
+    },
+    {
+      "cluster": "M0",
+      "cpu": 4
+    },
+    {
+      "cluster": "M0",
+      "cpu": 5
+    },
+    {
+      "cluster": "M1",
+      "cpu": 6
+    },
+    {
+      "cluster": "M1",
+      "cpu": 7
+    },
+    {
+      "cluster": "M1",
+      "cpu": 8
+    },
+    {
+      "cluster": "M1",
+      "cpu": 9
+    },
+    {
+      "cluster": "M1",
+      "cpu": 10
+    },
+    {
+      "cluster": "M1",
+      "cpu": 11
+    },
+    {
+      "cluster": "Super",
+      "cpu": 12
+    },
+    {
+      "cluster": "Super",
+      "cpu": 13
+    },
+    {
+      "cluster": "Super",
+      "cpu": 14
+    },
+    {
+      "cluster": "Super",
+      "cpu": 15
+    },
+    {
+      "cluster": "Super",
+      "cpu": 16
+    },
+    {
+      "cluster": "Super",
+      "cpu": 17
+    }
+  ],
+  "duration_s": 812.8964509963989,
+  "events": [
+    {
+      "expect": [
+        "Super"
+      ],
+      "gpu": false,
+      "k0": 29,
+      "k1": 44,
+      "peak_die": 68.734375,
+      "peak_tvd": 76.734375,
+      "phase": "S6",
+      "placement": {
+        "M0": 0.05902127231697426,
+        "M1": 0.026054393809883825,
+        "Super": 0.9979122634152171
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 1,
+      "threads": 6
+    },
+    {
+      "expect": [
+        "Super",
+        "M0|M1"
+      ],
+      "gpu": false,
+      "k0": 82,
+      "k1": 97,
+      "peak_die": 71.453125,
+      "peak_tvd": 79.453125,
+      "phase": "S6M",
+      "placement": {
+        "M0": 0.08972280563473846,
+        "M1": 0.9950120175416234,
+        "Super": 0.9983233714527916
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 1,
+      "threads": 12
+    },
+    {
+      "expect": [
+        "Super",
+        "M0",
+        "M1"
+      ],
+      "gpu": false,
+      "k0": 147,
+      "k1": 162,
+      "peak_die": 74.234375,
+      "peak_tvd": 82.234375,
+      "phase": "ALL",
+      "placement": {
+        "M0": 0.9988956828689405,
+        "M1": 0.9993066552403054,
+        "Super": 1
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 1,
+      "threads": 18
+    },
+    {
+      "expect": [],
+      "gpu": true,
+      "k0": 229,
+      "k1": 244,
+      "peak_die": 46.546875,
+      "peak_tvd": 54.26874923706055,
+      "phase": "GPU",
+      "placement": {
+        "M0": 0.0004139433551198257,
+        "M1": 0.06312964409445597,
+        "Super": 0.029816970275792415
+      },
+      "placement_ok": true,
+      "qos": "-",
+      "rep": 1,
+      "threads": 0
+    },
+    {
+      "expect": [
+        "Super"
+      ],
+      "gpu": false,
+      "k0": 311,
+      "k1": 326,
+      "peak_die": 69.890625,
+      "peak_tvd": 77.890625,
+      "phase": "S6",
+      "placement": {
+        "M0": 0.02503598285665568,
+        "M1": 0.07170092017761902,
+        "Super": 0.998329012606476
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 2,
+      "threads": 6
+    },
+    {
+      "expect": [
+        "Super",
+        "M0|M1"
+      ],
+      "gpu": false,
+      "k0": 375,
+      "k1": 390,
+      "peak_die": 72.890625,
+      "peak_tvd": 80.890625,
+      "phase": "S6M",
+      "placement": {
+        "M0": 0.9953022303864375,
+        "M1": 0.15432382413026338,
+        "Super": 0.9984636059627189
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 2,
+      "threads": 12
+    },
+    {
+      "expect": [
+        "Super",
+        "M0",
+        "M1"
+      ],
+      "gpu": false,
+      "k0": 439,
+      "k1": 454,
+      "peak_die": 74.609375,
+      "peak_tvd": 82.609375,
+      "phase": "ALL",
+      "placement": {
+        "M0": 0.9991680140236245,
+        "M1": 0.9991803101878816,
+        "Super": 1
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 2,
+      "threads": 18
+    },
+    {
+      "expect": [],
+      "gpu": true,
+      "k0": 508,
+      "k1": 523,
+      "peak_die": 46.734375,
+      "peak_tvd": 54.92499923706055,
+      "phase": "GPU",
+      "placement": {
+        "M0": 0.00041529152915291526,
+        "M1": 0.06987829890483592,
+        "Super": 0.049609645588408385
+      },
+      "placement_ok": true,
+      "qos": "-",
+      "rep": 2,
+      "threads": 0
+    },
+    {
+      "expect": [
+        "Super"
+      ],
+      "gpu": false,
+      "k0": 569,
+      "k1": 584,
+      "peak_die": 70.265625,
+      "peak_tvd": 78.265625,
+      "phase": "S6",
+      "placement": {
+        "M0": 0.03883340855093913,
+        "M1": 0.06463857194286843,
+        "Super": 0.9981859141129532
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 3,
+      "threads": 6
+    },
+    {
+      "expect": [
+        "Super",
+        "M0|M1"
+      ],
+      "gpu": false,
+      "k0": 651,
+      "k1": 666,
+      "peak_die": 72.0625,
+      "peak_tvd": 80.0625,
+      "phase": "S6M",
+      "placement": {
+        "M0": 0.9947489894762996,
+        "M1": 0.071796350993562,
+        "Super": 0.9983288163399658
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 3,
+      "threads": 12
+    },
+    {
+      "expect": [
+        "Super",
+        "M0",
+        "M1"
+      ],
+      "gpu": false,
+      "k0": 713,
+      "k1": 728,
+      "peak_die": 74.703125,
+      "peak_tvd": 82.703125,
+      "phase": "ALL",
+      "placement": {
+        "M0": 0.9982066858329338,
+        "M1": 0.9988970580064542,
+        "Super": 1
+      },
+      "placement_ok": true,
+      "qos": "user-initiated",
+      "rep": 3,
+      "threads": 18
+    },
+    {
+      "expect": [],
+      "gpu": true,
+      "k0": 782,
+      "k1": 797,
+      "peak_die": 46.890625,
+      "peak_tvd": 55.00312423706055,
+      "phase": "GPU",
+      "placement": {
+        "M0": 0,
+        "M1": 0.056806855572178516,
+        "Super": 0.02457869099104204
+      },
+      "placement_ok": true,
+      "qos": "-",
+      "rep": 3,
+      "threads": 0
+    }
+  ],
+  "fan": {
+    "control": "~/Library/Application Support/fanctl/control",
+    "note": "测试期间设为 2000,结束后恢复为 auto",
+    "previous": "auto"
+  },
+  "gpu": {
+    "cores": 32,
+    "dispatch_ms": 5.922124997596256,
+    "iters": 1526,
+    "name": "Apple M5 Max"
+  },
+  "model": "Mac17,14",
+  "options": {
+    "base": 6,
+    "cool": 15,
+    "fan": "2000",
+    "load": 15,
+    "phases": [
+      "S6",
+      "S6M",
+      "ALL",
+      "GPU"
+    ],
+    "reps": 3,
+    "settle_max": 45
+  },
+  "os": "Version 27.2.1 (Build 26B131)",
+  "planned_events": 12,
+  "started": "2026-12-08T22:50:39Z",
+  "stopped": null,
+  "tool": "pastecheck",
+  "version": 2
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="t">
+<title id="t">pastecheck: is the thermal paste on an Apple M5 Max even? It heats the chip part by part and compares the parts that should match. Schematic of the package: the GPU die next to the CPU die, whose three CPU clusters sit in a row, Super, M0, M1, in the order inferred from heat.</title>
+<style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.tx { fill: #1f1e1c; }
+.mu { fill: #6f6d66; }
+.clay { fill: #b3532f; }
+.sage { fill: #5f7347; }
+.eyebrow { font-size: 22px; letter-spacing: 4px; }
+.title { font-weight: 700; letter-spacing: -1.5px; }
+.tag { font-size: 28px; }
+.node { font-size: 24px; font-weight: 600; }
+.sub { font-size: 22px; }
+.cap { font-size: 22px; }
+.small { font-size: 20px; }
+.num { font-variant-numeric: tabular-nums; }
+.blk { font-size: 22px; font-weight: 600; }
+.die { font-size: 21px; }
+</style>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="20" fill="#faf9f5" stroke="#e6e3d9" stroke-width="1"/>
+<text class="mono eyebrow mu" x="72" y="104">APPLE SILICON · PASTE TEST</text>
+<text class="sans title tx" x="68" y="190" style="font-size:76px">pastecheck</text>
+<text class="sans tag mu" x="72" y="250">Is the paste on your M5 Max even?</text>
+<text class="sans tag mu" x="72" y="290">Heat the chip part by part, then</text>
+<text class="sans tag mu" x="72" y="330">compare parts that should match.</text>
+<rect x="690" y="62" width="500" height="296" rx="22" fill="#ffffff" stroke="#dedacf" stroke-width="1.5"/>
+<rect x="706" y="80" width="62" height="124.0" rx="8" fill="#dcd8cd"/>
+<rect x="706" y="216.0" width="62" height="124.0" rx="8" fill="#dcd8cd"/>
+<rect x="1112" y="80" width="62" height="124.0" rx="8" fill="#dcd8cd"/>
+<rect x="1112" y="216.0" width="62" height="124.0" rx="8" fill="#dcd8cd"/>
+<rect x="786" y="80" width="308" height="150" rx="8" fill="#ebe8df" stroke="#c4c0b4" stroke-width="1.5"/>
+<text class="sans die mu" x="940.0" y="151.0" text-anchor="middle">GPU die</text>
+<text class="mono small mu" x="940.0" y="181.0" text-anchor="middle">84 probes · 4 partitions</text>
+<rect x="796" y="240" width="288" height="104" rx="8" fill="#ebe8df" stroke="#c4c0b4" stroke-width="1.5"/>
+<rect x="806" y="250" width="112" height="52" rx="6" fill="#ffffff" stroke="#c4c0b4" stroke-width="2"/>
+<text class="sans blk tx" x="862.0" y="284" text-anchor="middle">Super</text>
+<rect x="928" y="250" width="66" height="52" rx="6" fill="#ffffff" stroke="#5f7347" stroke-width="2"/>
+<text class="sans blk tx" x="961.0" y="284" text-anchor="middle">M0</text>
+<rect x="1004" y="250" width="66" height="52" rx="6" fill="#ffffff" stroke="#5f7347" stroke-width="2"/>
+<text class="sans blk tx" x="1037.0" y="284" text-anchor="middle">M1</text>
+<text class="mono small mu" x="940.0" y="330" text-anchor="middle">CPU die</text>
+</svg>
